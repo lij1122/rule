@@ -4,14 +4,13 @@
 DOMAIN-SUFFIX,qichiyu.com
 DOMAIN-SUFFIX,lij.us.kg
 DOMAIN-SUFFIX,dpdns.org
-DOMAIN-SUFFIX,clawcloudrun.com
 DOMAIN-SUFFIX,oplist.org
 DOMAIN-SUFFIX,phncdn.com
-DOMAIN-SUFFIX,laowang.vip
+
 
 
 # 域名关键字匹配
-DOMAIN-KEYWORD, koyso
+DOMAIN-KEYWORD,koyso
 DOMAIN-KEYWORD,v2ex
 DOMAIN-KEYWORD,cerebras.ai
 
